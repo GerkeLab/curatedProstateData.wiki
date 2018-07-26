@@ -4,6 +4,7 @@ This example YAML section can be used as a template when formatting the YAML for
 label: Name for Internal Reference
 title: Long Title of the Data Set or Accompanying Paper
 accession: GSE0000
+year: 2001
 pubmed_id: [100001, 100002, 100003]
 doi: 10.1000/pnas.0000000000
 platform:
