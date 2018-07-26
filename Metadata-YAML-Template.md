@@ -35,3 +35,5 @@ comments: General comments, warnings, or notes about this source
 ```
 
 All of the above are currently optional fields except for `label`.
+
+A useful [YAML validator](https://codebeautify.org/yaml-validator)
